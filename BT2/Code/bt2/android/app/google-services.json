@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "786739558944",
+    "project_id": "bt2-auth",
+    "storage_bucket": "bt2-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786739558944:android:4b9ee055d87bb802449a45",
+        "android_client_info": {
+          "package_name": "com.example.bt2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv4hRZnB9d-_aXrbYFup1a_bb_Z-IAB8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
